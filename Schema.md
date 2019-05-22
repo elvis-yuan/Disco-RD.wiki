@@ -20,6 +20,7 @@
 |:------------------|:---------:|:--------------------------------|
 | `id`              | integer   | not null, primary key           |
 | `user_id`         | integer   | not null, indexed, foreign key  |
+| `user_alias`      | string    | optional                        |
 | `server_id`       | integer   | not null, indexed, foreign key  |
 | `created_at`      | datetime  | not null                        |
 | `updated_at`      | datetime  | not null                        |
@@ -47,6 +48,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `admin_id`           | integer   | not null, indexed, foreign key |
+| `icon_url` | string | |
 | `public`             | boolean   | not null, default: true        |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
