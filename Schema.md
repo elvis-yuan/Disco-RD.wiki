@@ -15,9 +15,10 @@
 + index on `email, unique: true`  
 + index on `session_token, unique: true`  
 
-## `connections`
+## `user_server_connections`
 | column name       | data type | details                         |
 |:------------------|:---------:|:--------------------------------|
+| `id`              | integer   | not null, primary key           |
 | `user_id`         | integer   | not null, indexed, foreign key  |
 | `server_id`       | integer   | not null, indexed, foreign key  |
 | `created_at`      | datetime  | not null                        |
@@ -26,13 +27,27 @@
 + index on `user_id` reference `users`  
 + index on `server_id` reference `servers`  
 + index on `[:user_id, :server_id], unique: true`  
+
+## `friends_connections`
+| column name       | data type | details                         |
+|:------------------|:---------:|:--------------------------------|
+| `id`              | integer   | not null, primary key           |
+| `user_id`         | integer   | not null, indexed, foreign key  |
+| `friend_id`       | integer   | not null, indexed, foreign key  |
+| `created_at`      | datetime  | not null                        |
+| `updated_at`      | datetime  | not null                        |
   
++ index on `user_id` reference `users`  
++ index on `friend_id` reference `users`  
++ index on `[:user_id, :friend_id], unique: true`  
+
 ## `servers`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `admin_id`           | integer   | not null, indexed, foreign key |
+| `public`             | boolean   | not null, default: true        |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -43,7 +58,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `title`              | string    | not null                       |
+| `title`           | string    | not null                       |
 | `server_id`       | integer   | not null, indexed, foreign key |         
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -56,6 +71,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `body`            | string    | not null
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `channel_id`      | integer   | not null, indexed, foreign key |         
 | `created_at`      | datetime  | not null                       |
