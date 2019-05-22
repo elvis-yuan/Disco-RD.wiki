@@ -1,4 +1,4 @@
-Welcome to the Disco-RD wiki! *name subject to change*
+Welcome to the Disco-RD wiki! *(name subject to change)*
 
 # Disco-RD Design Documents
 
