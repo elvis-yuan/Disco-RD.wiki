@@ -12,4 +12,5 @@ Disco-RD, a discord clone, that allow users to communicate with friends in chat 
 ### 5. Live Chat (3-4 days)  
 * Users can chat in real time with other users  
 ### 6. Direct Messaging via private servers (2 days)  
-* Users can direct message other users
+* Users can direct message other users  
+### 7. Create Production README
