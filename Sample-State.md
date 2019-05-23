@@ -5,7 +5,7 @@
     users: {  
       231: {  
         id: 231,  
-        alias: 'Dannis420',  
+        alias: 'Dannis',  
         user_icon: "https://visualpharm.com/assets/365/Discord-595b40b65ba036ed117d1344.svg", //default  
         authored_messages: [25],
         friends: [72, 33]
@@ -28,7 +28,7 @@
     servers: {  
       11: {  
         id: 11,  
-        title: 'App Academy 420',  
+        title: 'App Academy',  
         channels: [1, 2, 3],  
         connected_users: [231, 72, 33],
         icon_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"         
