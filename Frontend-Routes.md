@@ -16,5 +16,5 @@
    * `Users in the server`
 * `/servers/new` - New Server Form
 * `/channels/new` - New Channel Form
-* `/servers/:serverId/:channelId` - Server
+* `/servers/:serverId/:channelId` - Server landing page
    * `Servers Channel Chat`
