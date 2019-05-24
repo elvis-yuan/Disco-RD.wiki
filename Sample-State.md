@@ -44,24 +44,45 @@
     channels: {
       1: {
         id: 1,
+        server_id: 1,
         title: "Adams Circle",
         messages: [25, 26],
       },
       2: {
         id: 2,
+        server_id: 1,
         title: "Lunch Time",
         messages: [127]
       },
       3: {
         id: 3,
+        server_id: 1,
         title: "Im Lost",
         messages: [66]
-      }
+      },
+      5: {
+        id: 5,
+        server_id: 2,
+        title: "FigVaper",
+        messages: []
+      },
+      6: {
+        id: 6,
+        server_id: 2,
+        title: "SuperProps",
+        messages: []
+      },
+      7: {
+        id: 7,
+        server_id: 2,
+        title: "getElementById",
+        messages: []
+      },
     },
     messages: {
       25: {
         id: 25,
-        body: "Whats Up bois",
+        body: "Whats up guys",
         user_id: 231,
         created_at: //time
       },
