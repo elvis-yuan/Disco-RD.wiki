@@ -14,6 +14,5 @@
    * `Serverbar`  
    * `Channelbar`    
    * `Users in the server`
-* `/servers/new` - New Server Form
 * `/servers/:serverId/:channelId` - Server landing page
    * `Servers Channel Chat`
