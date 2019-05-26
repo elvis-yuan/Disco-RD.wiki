@@ -49,7 +49,8 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `admin_id`           | integer   | not null, indexed, foreign key |
-| `icon_url` | string | |
+| `invitation_code`    | string    | not null, indexed              |
+| `icon_url`           | string    | optional                       |
 | `public`             | boolean   | not null, default: true        |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
