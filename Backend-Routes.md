@@ -17,7 +17,7 @@
 
 ### `messages`  
 * `GET /api/channels/:id/messages/` - get all messages posted in a channel    
-* `POST /api/messages/` - create a message  
+* `POST /api/channels/:id/messages/` - create a message  
 * `PATCH /api/messages/` - update a message  
 * `DELETE /api/messages` - delete a message  
 
