@@ -7,7 +7,6 @@
         id: 231,  
         alias: 'Dannis',  
         user_icon: "https://visualpharm.com/assets/365/Discord-595b40b65ba036ed117d1344.svg", //default  
-        joined_servers: [11, 13],
         authored_messages: [25],
         friends: [72, 33]
       },  
@@ -15,7 +14,6 @@
         id: 72,  
         alias: "BobTheBuilder",  
         user_icon: "https://visualpharm.com/assets/365/Discord-595b40b65ba036ed117d1344.svg", //default  
-        joined_servers: [11, 13],
         authored_messages: [127],
         friends: [231, 33]
       },  
@@ -23,7 +21,6 @@
         id: 33,  
         alias: 'BrianTheBrain',  
         user_icon: "https://visualpharm.com/assets/365/Discord-595b40b65ba036ed117d1344.svg", //default 
-        joined_servers: [11, 13],
         authored_messages: [26, 66],
         friends: [231, 72]
       }  
