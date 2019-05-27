@@ -7,6 +7,7 @@
 * `POST /api/session` - log-in  
 * `DELETE /api/session` - log-out  
 ### `servers`  
+* `GET` /api/users/:id/servers - get all servers user is connected to
 * `POST /api/servers` - create server  
 * `DELETE /api/servers` - delete server
 * `PATCH /api/servers` - update server information  
