@@ -12,6 +12,7 @@
 * `POST /api/servers` - create server  
 * `DELETE /api/servers` - delete server
 * `PATCH /api/servers` - update server information  
+* `POST /api/servers/join` -join server
 ### `channels`  
 * `GET /api/servers/:id/channels` - get all channels within server  
 * `PATCH /api/channels/:id` - update channel information  
