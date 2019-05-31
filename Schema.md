@@ -56,7 +56,8 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `admin_id` references `users`  
-+ index on `admin_id unique: true`  
++ index on `admin_id`
++ index on `invitation_code` 
   
 ## `channels`
 | column name       | data type | details                        |
@@ -68,7 +69,7 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `server_id` references `servers`    
-+ index on `server_id unique: true`  
++ index on `server_id`  
 
 
 ## `messages`
