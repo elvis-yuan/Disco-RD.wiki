@@ -5,39 +5,35 @@
     users: {  
       231: {  
         id: 231,  
-        alias: 'Dannis',  
+        username: 'Dannis',  
         user_icon: "https://visualpharm.com/assets/365/Discord-595b40b65ba036ed117d1344.svg", //default  
-        authored_messages: [25],
-        friends: [72, 33]
       },  
       72: {  
+        username: 'Elax'
         id: 72,  
-        alias: "BobTheBuilder",  
         user_icon: "https://visualpharm.com/assets/365/Discord-595b40b65ba036ed117d1344.svg", //default  
-        authored_messages: [127],
-        friends: [231, 33]
       },  
       33: {  
+        username: 'Snorelax'
         id: 33,  
-        alias: 'BrianTheBrain',  
         user_icon: "https://visualpharm.com/assets/365/Discord-595b40b65ba036ed117d1344.svg", //default 
-        authored_messages: [26, 66],
-        friends: [231, 72]
       }  
     },  
     servers: {  
       11: {  
         id: 11,  
         title: 'App Academy',  
-        channels: [1, 2, 3],  
-        connected_users: [231, 72, 33],
+        channel_ids: [1, 2, 3],  
+        connected_user_ids: [231, 72, 33],
+        invitation_code: "xqn0HeM"
         icon_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"         
       },
       13: {
         id: 13,
         title: 'Free Us',
-        channels: [5, 6, 7],  
-        connected_users: [231, 72, 33],
+        channel_ids: [5, 6, 7],  
+        connected_user_ids: [231, 72, 33],
+        invitation_code: "2H1eSxl"
         icon_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
@@ -52,31 +48,31 @@
         id: 2,
         server_id: 1,
         title: "Lunch Time",
-        messages: [127]
+        message_ids: [127]
       },
       3: {
         id: 3,
         server_id: 1,
         title: "Im Lost",
-        messages: [66]
+        message_ids: [66]
       },
       5: {
         id: 5,
         server_id: 2,
         title: "FigVaper",
-        messages: []
+        message_ids: []
       },
       6: {
         id: 6,
         server_id: 2,
         title: "SuperProps",
-        messages: []
+        message_ids: []
       },
       7: {
         id: 7,
         server_id: 2,
         title: "getElementById",
-        messages: []
+        message_ids: []
       },
     },
     messages: {
@@ -107,10 +103,13 @@
     }
   },
   ui: {
-    loading: true/false
+    modal: null,
+    channel: null
   },
   errors: {
-    login: ["Incorrect username/password combination"]
+    channel: [],
+    server: [],
+    session: []
   },
-  session: { currentUserId: 231 }
+  session: { currentUserId: 231, prevUserId: null }
 }
