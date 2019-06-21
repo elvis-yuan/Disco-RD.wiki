@@ -1,8 +1,8 @@
 * Root  
   * App   
-    *  Navbar // hidden unless on root page  
+    *  Navbar 
     *  Main component
-    *  Footer  // hidden unless on root page  
+    *  Footer   
 
 * `/` - Home page
    * `navbar`
@@ -10,9 +10,12 @@
    * `footer`
 * `/login` - SessionForm
 * `/signup` - SessionForm  
-* `/servers/@home` - Main Application Landing Page  
-   * `Serverbar`  
-   * `Channelbar`    
-   * `Users in the server`
+* `/servers/@me` - Main Application Landing Page  
+   * `Server index`  
+   * `Direct message index`
+* `/servers/@me/:channelId` - Direct Messages
 * `/servers/:serverId/:channelId` - Server landing page
+   * `Server index`
+   * `Channel index`    
    * `Servers Channel Chat`
+   * `Users index`
